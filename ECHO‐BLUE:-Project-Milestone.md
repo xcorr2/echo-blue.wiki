@@ -25,6 +25,14 @@ Multiple wireless communication protocols are used in this radio system. The fir
 
 ![Project_comms_diagram drawio (2)](https://github.com/user-attachments/assets/4f5192b5-9350-45ab-be93-2fe90fd14a61)
 
+## Integration and Implementation
+| Team Member | Responsibilities |
+|-------------|------------------|
+| **Member A** | - SDR drivers  <br> - Data streaming capabilities, latency integration, and decoding  <br> - Post-processing requirements, audio quantisation, and packet format |
+| **Member B** | - Integration of user interface and user-defined variables  <br> - User control BLE protocol  <br> - Management of user-defined variables, GUI updates, accelerometer data |
+| **Member C** | - SDR drivers  <br> - Frequency demodulation, FFT, and frequency correction algorithms  <br> - HTTP integration and control protocol |
+
+
 ## Deliverables
 | Number | Deliverable | Performance Indicator |
 |-------|-----|---------|
