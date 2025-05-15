@@ -42,3 +42,9 @@ Valid radio stations play audio through speaker.
 
 ### Wisdom
 User controls audio of speaker through gestures.
+
+## Sensor Integration
+| Sensor | Purpose | Data Required | Interface |
+|-------|-----|---------| ------- |
+| Accelerometer | Recognise gestures for speaker volume changes | Movement detection through changes in velocity | GPIO pins |
+| RTL-SDR | Capture audio broadcasts | Radio frequencies | Bluetooth broadcasts |
