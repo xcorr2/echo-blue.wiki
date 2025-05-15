@@ -4,6 +4,7 @@
 
 ## Sensor Integration
 | Sensor | Purpose | Data Required | Interface |
+|-------|-----|---------|
 | Accelerometer | | | |
 | | | | |
 | | | | |
