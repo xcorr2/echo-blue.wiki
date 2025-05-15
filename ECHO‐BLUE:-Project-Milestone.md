@@ -29,10 +29,11 @@ Radio frequencies, read from antenna.
 
 ### Information
 The data turns into a radio frequency interpreted as an AM or FM band.
+Valid radio station (yes/no)
 
 ### Knowledge
-Interpret frequency, determining if it is a valid radio station.
-A valid radio station will have audio.
+Dashboard records broadcast.
+Valid radio stations play audio through speaker.
 
 ### Wisdom
-Based on the knowledge of the radio station, the audio from the station can be played through audio speakers.
+User controls audio of speaker through gestures.
