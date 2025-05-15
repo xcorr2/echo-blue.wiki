@@ -1,4 +1,7 @@
 # ECHO-BLUE - SDR enabled FM receiver and transmission
+## Group Members
+Ethan Wooldridge, Henry Parcell, Lachlan Skeen
+
 ## Topic
 Topic D: RTL-SDR embedded device network.
 
