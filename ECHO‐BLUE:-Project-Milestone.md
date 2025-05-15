@@ -26,6 +26,13 @@ Multiple wireless communication protocols are used in this radio system. The fir
 ![Project_comms_diagram drawio (2)](https://github.com/user-attachments/assets/4f5192b5-9350-45ab-be93-2fe90fd14a61)
 
 ## Integration and Implementation
+#### Receiver Node Sensor
+- Accelerometer: Gesture-based control of volume from direction of movement.
+
+#### Radio Node Sensor
+- Radio Receiver: Reception of VHF wireless spectrum.
+
+
 | Team Member | Responsibilities |
 |-------------|------------------|
 | **Member A** | - SDR drivers  <br> - Data streaming capabilities, latency integration, and decoding  <br> - Post-processing requirements, audio quantisation, and packet format |
