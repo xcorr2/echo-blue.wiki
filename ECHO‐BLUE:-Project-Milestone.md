@@ -12,6 +12,7 @@ This project demonstrates the capabilities of a remotely accessible radio system
 
 ### Radio Node Process Diagram
 The 'radio' node is comprised of an RTL-SDR dongle connected to a PC or Raspberry Pi. This node serves to receive the desired radio frequency samples, demodulate, and transmit this data to the receiver/client nodes. The process diagram for this node is below:
+
 ![Node_radio](https://github.com/user-attachments/assets/22d31d0f-aa07-4b39-82f5-679039818876)
 
 
@@ -42,9 +43,3 @@ Valid radio stations play audio through speaker.
 
 ### Wisdom
 User controls audio of speaker through gestures.
-
-## Sensor Integration
-| Sensor | Purpose | Data Required | Interface |
-|-------|-----|---------| ------- |
-| Accelerometer | Recognise gestures for speaker volume changes | Movement detection through changes in velocity | GPIO pins |
-| RTL-SDR | Capture audio broadcasts | Radio frequencies | Bluetooth broadcasts |
