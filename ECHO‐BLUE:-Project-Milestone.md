@@ -7,10 +7,10 @@ This project demonstrates the capabilities of a remotely accessible radio system
 
 ## System Level Overview
 
-# System Architecture Pyramid
+### System Architecture Pyramid
 ![Pyramid](https://github.com/user-attachments/assets/4e86d110-847f-4057-86ab-4e570d1aec7f)
 
-# Wireless Communication Protocol Diagram
+### Wireless Communication Protocol Diagram
 ![Project_comms_diagram drawio (2)](https://github.com/user-attachments/assets/4f5192b5-9350-45ab-be93-2fe90fd14a61)
 
 ## Deliverables
@@ -21,9 +21,3 @@ This project demonstrates the capabilities of a remotely accessible radio system
 | 3 | Radio Control | The receiver node should be able to control center frequency, bandwidth and gain of the SDR to effectively change stations. |
 | 4 | Gestures and Higher Functionality | The receiver node should possess improved functionality to control volume using gestures. A GUI should be implemented to allow improved control of user defined variables. Station presets will be implemented to allow for easier use. |
 | 5 | Alternative Connection Sources | HTTP will be used to emulate the functionality of the receiver node over the internet. Effectively allowing the radio node to be placed anywhere with Wi-Fi reception. |
-
-##DKIW
-### Data
-### Information
-### Knowledge
-### Wisdom
