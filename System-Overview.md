@@ -5,9 +5,8 @@
 ## Sensor Integration
 | Sensor | Purpose | Data Required | Interface |
 |-------|-----|---------| ------- |
-| Accelerometer | | | |
-| | | | |
-| | | | |
+| Accelerometer | Recognise gestures for speaker volume changes | Movement detection through changes in velocity | GPIO pins |
+| RTL-SDR | Capture audio broadcasts | Radio frequencies | Bluetooth broadcasts |
 
 
 ## Communication
