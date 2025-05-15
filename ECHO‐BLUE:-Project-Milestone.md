@@ -19,3 +19,9 @@ Design and implement an AM/FM radio receiver system that tunes, demodulates and 
 | 3 | Radio Control | The receiver node should be able to control center frequency, bandwidth and gain of the SDR to effectively change stations. |
 | 4 | Gestures and Higher Functionality | The receiver node should possess improved functionality to control volume using gestures. A GUI should be implemented to allow improved control of user defined variables. Station presets will be implemented to allow for easier use. |
 | 5 | Alternative Connection Sources | HTTP will be used to emulate the functionality of the receiver node over the internet. Effectively allowing the radio node to be placed anywhere with Wi-Fi reception. |
+
+##DKIW
+### Data
+### Information
+### Knowledge
+### Wisdom
