@@ -21,6 +21,8 @@ The 'receiver' node is any client connected to the radio node either via Bluetoo
 ![Node_receiver](https://github.com/user-attachments/assets/241fd1f2-a4b1-4c7b-8ba4-c8b80050a139)
 
 ### Wireless Communication Protocol Diagram
+Multiple wireless communication protocols are used in this radio system. The first of which is the actually incoming wireless radio data. Whilst the receiver node can capture any arbitrary radio spectrum information, if the user tunes the device to a valid radio station, the system will attempt to demodulate the data into audio and extract the RDS information sent by the station. The recorded data will then be processed by the radio node before being sent either to the dashboard via HTTP or to a connected client/receiver node directly via Bluetooth. The below diagram also demonstrates the use-case when the SDR radio node is located far from the receiver, so that via the internet and HTTP requests, it can still access this data no matter where it is in the world.
+
 ![Project_comms_diagram drawio (2)](https://github.com/user-attachments/assets/4f5192b5-9350-45ab-be93-2fe90fd14a61)
 
 ## Deliverables
