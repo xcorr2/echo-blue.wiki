@@ -51,6 +51,6 @@ Whilst this project will remain flexible and allow for tasks to change over time
 | 4 | Gestures and Higher Functionality | The receiver node should possess improved functionality to control volume using gestures. A GUI should be implemented to allow improved control of user defined variables. Station presets will be implemented to allow for easier use. | Gesture recognition accuracy near-perfect. |
 | 5 | Alternative Connection Sources | HTTP will be used to emulate the functionality of the receiver node over the internet. Effectively allowing the radio node to be placed anywhere with Wi-Fi reception. | High fidelity connection, minimized data loss and connection downtime. |
 
-## Gnatt chart
+## Gantt chart
 ![image](https://github.com/user-attachments/assets/3f13acf6-17ce-42f6-8da4-b60c246ee7ad)
 
