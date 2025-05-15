@@ -15,6 +15,10 @@ The 'radio' node is comprised of an RTL-SDR dongle connected to a PC or Raspberr
 
 ![Node_radio](https://github.com/user-attachments/assets/22d31d0f-aa07-4b39-82f5-679039818876)
 
+### Receiver Node Process Diagram
+The 'receiver' node is any client connected to the radio node either via Bluetooth directly (when in range). Or remotely via the internet using HTTP requests. The node itself can be either a PC or an ESP32 CORE2 M5, which will access the recordings from the radio node and can play the audio via streaming directly or via the TagoIO dashboard. Below is the process chart of this receiver client node:
+
+![Node_receiver](https://github.com/user-attachments/assets/241fd1f2-a4b1-4c7b-8ba4-c8b80050a139)
 
 ### Wireless Communication Protocol Diagram
 ![Project_comms_diagram drawio (2)](https://github.com/user-attachments/assets/4f5192b5-9350-45ab-be93-2fe90fd14a61)
