@@ -5,10 +5,12 @@ Topic D: RTL-SDR embedded device network.
 ## Project Overview
 This project demonstrates the capabilities of a remotely accessible radio system. In particular, the project will be focused on an AM/FM radio system, however this could be expanded to any region on the frequency spectrum. The RTL-SDR dongle will be used to capture and demodulate these audio broadcasts and will transmit this data to other devices connected to the network. In effect, it will act as an audio server that will tune to the desired frequency and handle the demodulation and audio processing before sending this on to connected clients. The two types of clients will include PCs connected to the remotely hosted TagoIO dashboard as well as ESP32 M5 Core2 devices. On the dashboard, users will be able to schedule recordings in advance on their desired frequency, and once the RTC timer reaches this time, it will capture the information and upload the recordings to the dashboard. Furthermore, if the frequency supplied by the client is a valid FM radio station, the RTL-SDR will attempt to decode the digital RDS (radio data system) information and display this information to the receiving clients. Further functionality will be enabled on the Core2, such as a GUI and gesture control to control the speaker's volume. 
 
-## Objective
-Design and implement an AM/FM radio receiver system that tunes, demodulates and plays local AM (520-1710 kHz) and FM (88-108 Mhz) radio stations.
+## System Level Overview
 
-## Wireless Communication Protocol Diagram
+# System Architecture Pyramid
+![Pyramid](https://github.com/user-attachments/assets/4e86d110-847f-4057-86ab-4e570d1aec7f)
+
+# Wireless Communication Protocol Diagram
 ![Project_comms_diagram drawio (2)](https://github.com/user-attachments/assets/4f5192b5-9350-45ab-be93-2fe90fd14a61)
 
 ## Deliverables
