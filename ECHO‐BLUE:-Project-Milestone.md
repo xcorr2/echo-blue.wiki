@@ -32,6 +32,10 @@ Multiple wireless communication protocols are used in this radio system. The fir
 #### Radio Node Sensor
 - Radio Receiver: Reception of VHF wireless spectrum.
 
+#### Web Dashboard and Viewer
+- Dashboard: TagoIO remotely hosted web dashboard, communication via HTTP. Will display statics and uploads of recent radio recordings.
+
+
 ### Outline of group task allocations
 Whilst this project will remain flexible and allow for tasks to change over time, some basic responsibilities are outlined in the below table:
 
