@@ -1,4 +1,4 @@
-# ECHO-BLUE - SDR enabled FM receiver and transmission
+# Software-defined radio FM receiver and transmission system
 ## Topic
 Topic D: RTL-SDR embedded device network.
 
