@@ -1,7 +1,4 @@
 # ECHO-BLUE - SDR enabled FM receiver and transmission
-## Group Members
-Ethan Wooldridge, Henry Parcell, Lachlan Skeen
-
 ## Topic
 Topic D: RTL-SDR embedded device network.
 
@@ -12,6 +9,11 @@ This project demonstrates the capabilities of a remotely accessible radio system
 
 ### System Architecture Pyramid
 ![Pyramid](https://github.com/user-attachments/assets/4e86d110-847f-4057-86ab-4e570d1aec7f)
+
+### Radio Node Process Diagram
+The 'radio' node is comprised of an RTL-SDR dongle connected to a PC or Raspberry Pi. This node serves to receive the desired radio frequency samples, demodulate, and transmit this data to the receiver/client nodes. The process diagram for this node is below:
+![Node_radio](https://github.com/user-attachments/assets/22d31d0f-aa07-4b39-82f5-679039818876)
+
 
 ### Wireless Communication Protocol Diagram
 ![Project_comms_diagram drawio (2)](https://github.com/user-attachments/assets/4f5192b5-9350-45ab-be93-2fe90fd14a61)
