@@ -11,9 +11,8 @@ Design and implement an AM/FM radio receiver system that tunes, demodulates and 
 ## Deliverables
 | Number | Deliverable | Performance Indicator |
 |-------|-----|---------|
-| 1 | FM Radio Receiving | - The project will seek to deliver processing, reception and controlled scanning of the VHF EMF frequency. Including target centre frequencies for FM radio reception.
-- Enhanced progress will allow for reception of alternative modulation sources such as AM in the same radio spectrum. |
-| 2 | User must be able to interact with system easily | Interactive GUI |
-| 3 | Read radio frequencies and transmit to a PC for decoding | Bluetooth connection to M5 Core 2 which wirelessly transmits packets to nucleo for processing|
+| 1 | FM Radio Receiving | - The project will seek to deliver processing, reception and controlled scanning of the VHF EMF frequency. Including target centre frequencies for FM radio reception. Enhanced progress will allow for reception of alternative modulation sources such as AM in the same radio spectrum. |
+| 2 | Data Streaming | The project will seek to enable full duplex Bluetooth data streaming to carry audio packets from the radio node to the receiver node. |
+| 3 | Radio Control | The receiver node should be able to control center frequency, bandwidth and gain of the SDR to effectively change stations. |
 | 4 | | |
 | 5 | | |
