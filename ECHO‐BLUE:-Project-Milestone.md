@@ -8,6 +8,9 @@ This project demonstrates the capabilities of a remotely accessible radio system
 ## Objective
 Design and implement an AM/FM radio receiver system that tunes, demodulates and plays local AM (520-1710 kHz) and FM (88-108 Mhz) radio stations.
 
+## Wireless Communication Protocol Diagram
+![Project_comms_diagram drawio (2)](https://github.com/user-attachments/assets/4f5192b5-9350-45ab-be93-2fe90fd14a61)
+
 ## Deliverables
 | Number | Deliverable | Performance Indicator |
 |-------|-----|---------|
