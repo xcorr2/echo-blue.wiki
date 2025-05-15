@@ -7,7 +7,7 @@ This project demonstrates the capabilities of a remotely accessible radio system
 
 ## System Level Overview
 
-### System Architecture Pyramid
+### DKIW / System Architecture Pyramid
 ![Pyramid](https://github.com/user-attachments/assets/4e86d110-847f-4057-86ab-4e570d1aec7f)
 
 ### Radio Node Process Diagram
@@ -32,6 +32,8 @@ Multiple wireless communication protocols are used in this radio system. The fir
 #### Radio Node Sensor
 - Radio Receiver: Reception of VHF wireless spectrum.
 
+### Outline of group task allocations
+Whilst this project will remain flexible and allow for tasks to change over time, some basic responsibilities are outlined in the below table:
 
 | Team Member | Responsibilities |
 |-------------|------------------|
@@ -39,27 +41,12 @@ Multiple wireless communication protocols are used in this radio system. The fir
 | **Member B** | - Integration of user interface and user-defined variables  <br> - User control BLE protocol  <br> - Management of user-defined variables, GUI updates, accelerometer data |
 | **Member C** | - SDR drivers  <br> - Frequency demodulation, FFT, and frequency correction algorithms  <br> - HTTP integration and control protocol |
 
+
 ## Deliverables
-| Number | Deliverable | Performance Indicator | Key Metric |
-|-------|-----|---------|---------|
-| 1 | FM Radio Receiving | The project will seek to deliver processing, reception and controlled scanning of the VHF EMF frequency. Including target center frequencies for FM radio reception. Enhanced progress will allow for reception of alternative modulation sources such as AM in the same radio spectrum. | Successful audio acquisition rate across the 88-108 MHz FM band with signal strength ≥ -60 dBm |
-| 2 | Data Streaming | The project will seek to enable full duplex Bluetooth data streaming to carry audio packets from the radio node to the receiver node. | Streaming latency < 200ms |
-| 3 | Radio Control | The receiver node should be able to control center frequency, bandwidth and gain of the SDR to effectively change stations. | Command response time < 500ms |
-| 4 | Gestures and Higher Functionality | The receiver node should possess improved functionality to control volume using gestures. A GUI should be implemented to allow improved control of user defined variables. Station presets will be implemented to allow for easier use. | Gesture recognition accuracy near-perfect. |
-| 5 | Alternative Connection Sources | HTTP will be used to emulate the functionality of the receiver node over the internet. Effectively allowing the radio node to be placed anywhere with Wi-Fi reception. |  |
-
-
-## DKIW
-### Data
-Radio frequencies, read from antenna.
-
-### Information
-The data turns into a radio frequency interpreted as an AM or FM band.
-Valid radio station (yes/no)
-
-### Knowledge
-Dashboard records broadcast.
-Valid radio stations play audio through speaker.
-
-### Wisdom
-User controls audio of speaker through gestures.
+| Number | Deliverable | Performance Indicator |
+|-------|-----|---------|
+| 1 | FM Radio Receiving | The project will seek to deliver processing, reception and controlled scanning of the VHF EMF frequency. Including target center frequencies for FM radio reception. Enhanced progress will allow for reception of alternative modulation sources such as AM in the same radio spectrum. |
+| 2 | Data Streaming | The project will seek to enable full duplex Bluetooth data streaming to carry audio packets from the radio node to the receiver node. |
+| 3 | Radio Control | The receiver node should be able to control center frequency, bandwidth and gain of the SDR to effectively change stations. |
+| 4 | Gestures and Higher Functionality | The receiver node should possess improved functionality to control volume using gestures. A GUI should be implemented to allow improved control of user defined variables. Station presets will be implemented to allow for easier use. |
+| 5 | Alternative Connection Sources | HTTP will be used to emulate the functionality of the receiver node over the internet. Effectively allowing the radio node to be placed anywhere with Wi-Fi reception. |
