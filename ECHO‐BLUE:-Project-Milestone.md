@@ -46,7 +46,7 @@ Whilst this project will remain flexible and allow for tasks to change over time
 | **Member C** | - SDR drivers  <br> - Frequency demodulation, FFT, and frequency correction algorithms  <br> - HTTP integration and control protocol |
 
 ## Gantt chart
-![image](https://github.com/user-attachments/assets/b4260189-6e00-4b6a-93d5-09397a25c986)
+![image](https://github.com/user-attachments/assets/fe169b32-425b-493a-99ad-248051373f19)
 
 ## Deliverables
 | Number | Deliverable | Performance Indicator | Key Metric |
